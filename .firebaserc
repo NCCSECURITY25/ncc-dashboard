@@ -1,0 +1,14 @@
+{
+  "projects": {
+    "default": "ncc-haulers-apps"
+  },
+  "targets": {
+    "ncc-haulers-apps": {
+      "hosting": {
+        "admin": [
+          "ncc-admin-dashboard"
+        ]
+      }
+    }
+  }
+}
